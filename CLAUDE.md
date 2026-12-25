@@ -1,8 +1,8 @@
 # Video editing rules (standing instructions)
 
-Apply these to every video the user provides unless they say otherwise.
+## Captions (applies ONLY to these two videos: the Nan Xiang dialogue video and the dumpling heist video)
+Do not apply these caption rules to other videos unless the user asks.
 
-## Captions
 1. Clean, bold sans-serif font for all captions. Never use script fonts.
 2. Tighten letter spacing slightly so words sit closer together and read easily.
 3. When the user stresses a word with their voice, make that word noticeably bigger on screen.
