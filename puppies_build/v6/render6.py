@@ -16,7 +16,8 @@ def job(i,c,s,d,sp):
     n='%02d'%i; src=float(d)*float(sp)
     y=yavg(c,s,src); g=max(0.9,min(1.35,(math.log(y/255)/math.log(TARGET/255))**0.6))
     z=f"(1.02+0.045*t/{d})"
-    vf=(f"setpts=(PTS-STARTPTS)/{sp},scale=1080:1920:flags=lanczos,{G},eq=gamma={g:.3f},{WARM},{SK},"
+    pre="crop=1440:2560:380:300," if c=="7522" else ""
+    vf=(f"setpts=(PTS-STARTPTS)/{sp},{pre}scale=1080:1920:flags=lanczos,{G},eq=gamma={g:.3f},{WARM},{SK},"
         f"scale=w='2*trunc(1080*{z}/2)':h=-2:eval=frame:flags=bicubic,crop=1080:1920,setsar=1,fps=30,trim=duration={d},format=yuv420p")
     subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-ss',s,'-t',str(src+0.1),'-i',RAW%c,'-map','0:v:0','-an','-vf',vf,'-c:v','libx264','-crf','10','-preset','fast','-r','30',f'seg/v{n}.mp4'],check=True)
     af=f"atempo={sp}," if float(sp)!=1 else ""
