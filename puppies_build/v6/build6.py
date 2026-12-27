@@ -107,7 +107,8 @@ cap(T[4], T[7], 'slideL', 1260, 'for $69 a person\\Nyou can do yoga and\\nplay w
 # 3. montage labels, only where a moment needs one
 cap(T[7], T[8], 'pop', 1060, 'zoomies', size=116)
 cap(T[9], T[10], 'bounce', 1060, 'tug of war', size=116)
-cap(T[12], T[13], 'pop', 1480, 'puppy kisses', size=116)
+cap(T[11], T[12], 'bounce', 1660, 'into the bag they go', size=110)
+cap(T[12], T[13], 'pop', 1450, 'nose to nose kisses', size=110)
 cap(T[13], T[14], 'slideR', 1060, 'they roam free\\Nthe whole class', size=108)
 # 4. end on the best close up, clean
 
