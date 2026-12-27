@@ -20,7 +20,7 @@ cap(T[0], T[4], 'bounce', 1060, 'found this cool\\Nart museum\\Nfull of puppies'
 pin(T[0]+0.5, T[4], 330, 'Paradigm Gallery, Old City')
 # 2. what it costs / what you get, across her + class + playing
 cap(T[4], T[6], 'slideL', 1260, 'for $69 a person\\Nyou can do yoga', size=104)
-cap(T[6], T[7], 'pop', 660, 'and play with puppies', size=104)
+cap(T[6], T[7], 'pop', 300, 'and play with puppies', size=104)
 # 3. montage labels, only where a moment needs one
 cap(T[7], T[8], 'pop', 1060, 'zoomies', size=116)
 cap(T[9], T[10], 'bounce', 1060, 'tug of war', size=116)
