@@ -16,14 +16,14 @@ def pin(t0, t1, y, label):
               f'{{\\1c&H3A3AE8&\\3c&HFFFFFF&\\3a&H00&\\blur0\\bord3\\p2}}{norm(PIN)}{{\\p0{SOFT}}} {label}')
 
 # 1. hook line, across exterior -> lobby -> sign -> puppy pen
-cap(T[0], T[4], 'bounce', 1060, 'found this cool\\Nart museum\\Nfull of puppies', size=108)
-pin(T[0]+0.5, T[4], 330, 'Paradigm Gallery, Old City')
+cap(T[0], T[3], 'bounce', 1060, 'found this cool\\Nart museum\\Nfull of puppies', size=108)
+ev.append(f'Dialogue: 5,{ts(T[3])},{ts(T[4])},Main,,0,0,0,,{{\\an5\\pos(540,1580)\\fnTinos\\b1\\fs108\\fsp-1{SOFT}}}found this cool\\Nart museum\\Nfull of puppies')
+pin(T[0]+0.5, T[3], 330, 'Paradigm Gallery, Old City')
 # 2. what it costs / what you get, across her + class + playing
 cap(T[4], T[6], 'slideL', 1260, 'for $69 a person\\Nyou can do yoga', size=104)
 cap(T[6], T[7], 'pop', 300, 'and play with puppies', size=104)
 # 3. montage labels, only where a moment needs one
 cap(T[7], T[8], 'pop', 1060, 'zoomies', size=116)
-cap(T[9], T[10], 'bounce', 1060, 'tug of war', size=116)
 cap(T[11], T[12], 'bounce', 1660, 'into the bag they go', size=110)
 cap(T[14], T[15], 'slideR', 1060, 'they roam free\\Nthe whole class', size=108)
 # 4. end on the best close up, clean
