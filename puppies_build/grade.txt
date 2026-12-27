@@ -1,0 +1,1 @@
+eq=gamma=1.07:contrast=1.05,colorbalance=rm=0.012:bm=-0.008:rh=0.01:bh=-0.01:bs=0.01,vibrance=intensity=0.12:rbal=0.6:gbal=1.2:bbal=1.2,curves=master='0/0.01 0.25/0.265 0.75/0.79 1/1'
