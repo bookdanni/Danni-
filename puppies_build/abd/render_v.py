@@ -1,5 +1,7 @@
 import subprocess, math, os, sys, concurrent.futures as cf
-RAW='/home/user/Danni-/raw_new/IMG_%s.MOV'
+class _R(str):
+    def __mod__(self,c): return f'/home/user/Danni-/raw_new/trim/{c}.mov' if str(c).startswith('T') else f'/home/user/Danni-/raw_new/IMG_{c}.MOV'
+RAW=_R('x')
 G=open('../grade/G.txt').read().strip()
 WARM="colorbalance=rm=0.015:gm=0.004:bm=-0.015:rh=0.01:bh=-0.012,vibrance=intensity=0.08"
 SK="split[a][b];[b]bilateral=sigmaS=6:sigmaR=0.06[s];[a][s]blend=all_mode=normal:all_opacity=0.35,cas=strength=0.45"
