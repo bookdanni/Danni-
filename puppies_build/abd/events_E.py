@@ -2,9 +2,8 @@ exec(open(f'{B}/common.py').read())
 # E: funny meme captions + discovery opener + mirror pic + B's best moments
 MM = r'\fnArimo Pin\b1\fs74\fsp-1\1c&HFFFFFF&\3c&H000000&\bord6\shad0'
 def m(t0, t1, kind, y, s, size=74): line(t0, t1, kind, 540, y, MM.replace('\\fs74', f'\\fs{int(size*1.3)}'), s)
-m(T[0], T[2], 'bounce', 420, 'i found an art museum\\Nwith puppy yoga in philly')
-pin(T[0]+0.6, T[2], 640, 'Paradigm Gallery, Old City', size=64)
-m(T[2], T[3], 'slideL', 300, 'obligatory mirror pic\\Nwith the doggie')
+m(T[0], T[3], 'bounce', 420, 'i found an art museum\\Nwith puppy yoga in philly')
+pin(T[0]+0.6, T[3], 640, 'Paradigm Gallery, Old City', size=64)
 m(T[3], T[4], 'pop', 420, 'me: tonight i\'m actually\\Ngonna focus on my yoga')
 m(T[4], T[6], 'pop', 420, 'the puppies:', size=96)
 m(T[6], T[7], 'bounce', 330, 'WRESTLEMANIA', size=110)
