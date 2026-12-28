@@ -1,0 +1,14 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: M,Arimo Pin,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,-1,0,1,7,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.00,0:00:01.00,M,,0,0,0,,{\an5\pos(540,1330)\fs92}i found an art museum\Nwith puppy yoga in philly
+Dialogue: 6,0:00:00.00,0:00:01.00,M,,0,0,0,,{\an5\pos(540,1520)\fs66\1c&HFFFFFF&\3c&H000000&\3a&H90&\bord2.5\blur2\4c&H000000&\4a&H70&\shad3}{\1c&H3A3AE8&\3c&HFFFFFF&\3a&H00&\blur0\bord3\p2}m 26.0 74.0 b 16.0 58.0 0.0 44.0 0.0 28.0 b 0.0 12.0 12.0 0.0 26.0 0.0 b 40.0 0.0 52.0 12.0 52.0 28.0 b 52.0 44.0 36.0 58.0 26.0 74.0 m 26.0 18.0 b 20.0 18.0 16.0 22.0 16.0 28.0 b 16.0 34.0 20.0 38.0 26.0 38.0 b 32.0 38.0 36.0 34.0 36.0 28.0 b 36.0 22.0 32.0 18.0 26.0 18.0 {\p0\1c&HFFFFFF&\3c&H000000&\3a&H90&\bord2.5\blur2\4c&H000000&\4a&H70&\shad3} Paradigm Gallery, Old City

@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: M,Arimo Pin,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,-1,0,1,7,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.00,0:00:01.00,M,,0,0,0,,{\an5\pos(540,355)\fnFredoka Cute\b0\fs215\fsp-3\1c&H004DD8FF&\3c&H007A2FE0&\bord14\shad7\4c&H40104A&\4a&H60&\frz-4}PUPPY YOGA
+Dialogue: 5,0:00:00.00,0:00:01.00,M,,0,0,0,,{\an5\pos(560,530)\fnFredoka Cute\b0\fs120\fsp-2\1c&H00FFFFFF&\3c&H009A5CFF&\bord11\shad5\4c&H40104A&\4a&H60&\frz-4}in philly!
+Dialogue: 4,0:00:00.00,0:00:01.00,M,,0,0,0,,{\an5\pos(300,1560)\1c&H00FFFFFF&\3c&H009A5CFF&\bord8\shad0\frz6\p1}m 75.0 0.0 l 345.0 0.0 b 386.4 0.0 420.0 33.6 420.0 75.0 l 420.0 75.0 b 420.0 116.4 386.4 150.0 345.0 150.0 l 75.0 150.0 b 33.6 150.0 0.0 116.4 0.0 75.0 l 0.0 75.0 b 0.0 33.6 33.6 0.0 75.0 0.0 {\p0}
+Dialogue: 5,0:00:00.00,0:00:01.00,M,,0,0,0,,{\an5\pos(300,1560)\fnFredoka Cute\b0\fs96\fsp-2\1c&H007A2FE0&\bord0\shad0\frz6}$69 a person
