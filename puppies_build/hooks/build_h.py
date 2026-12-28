@@ -198,7 +198,7 @@ def _shk():
     return f"scale=1160:2062,crop=1080:1920:x='40+{ex}':y='71+{ey}',"
 SHK = _shk()
 fc = (f"[1:a]{amb}[amb];[2:a]aformat=channel_layouts=stereo,volume=0dB[fx];"
-      f"[amb][fx]amix=inputs=2:normalize=0,volume=GAIN,alimiter=limit=0.89:level=false,afade=t=out:st={TOTAL-0.35:.2f}:d=0.35[aout];"
+      f"[amb][fx]amix=inputs=2:normalize=0,volume=GAIN,alimiter=limit=0.78:level=false:attack=2:release=60,afade=t=out:st={TOTAL-0.35:.2f}:d=0.35[aout];"
       f"[0:v]{SHK}subtitles={B}/overlay_{VTAG}.ass:fontsdir={os.path.expanduser('~/.fonts')},format=yuv420p[vout]")
 def run(gain, out, measure=False):
     cmd = ['ffmpeg', '-nostdin', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{B}/vlist_{VTAG}.txt', '-i', f'{B}/amb_{VTAG}.wav', '-i', f'{B}/sfx_{VTAG}.wav',
@@ -216,7 +216,7 @@ subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', f'{B}/amb_{VTAG
                 f"[0:a]{amb}[amb];[1:a]aformat=channel_layouts=stereo[fx];[amb][fx]amix=inputs=2:normalize=0", tmp], check=True)
 r = subprocess.run(['ffmpeg', '-nostdin', '-i', tmp, '-af', 'loudnorm=print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
 I = float(json.loads(r[r.rindex('{'):r.rindex('}') + 1])['input_i'])
-gain = round(-16 - I, 2)  # natural room sound under in-app music
+gain = round(-17 - I, 2)  # natural room sound under in-app music
 print('measured', I, 'gain', gain)
 run(gain, OUT)
 print('wrote', OUT, TOTAL)
