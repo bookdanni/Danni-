@@ -6,7 +6,7 @@ G=open('../grade/G.txt').read().strip()
 WARM="colorbalance=rm=0.015:gm=0.004:bm=-0.015:rh=0.01:bh=-0.012,vibrance=intensity=0.08"
 SK="split[a][b];[b]bilateral=sigmaS=6:sigmaR=0.06[s];[a][s]blend=all_mode=normal:all_opacity=0.35,cas=strength=0.45"
 TARGET=142.0
-TAG=sys.argv[1]; PUNCH=TAG in ('B','K1','K2','K4')
+TAG=sys.argv[1]; PUNCH=TAG in ('B','K1','K2','K4','K5','K6','K7')
 segs=[l.split() for l in open(f'segs_{TAG}.txt') if l.strip()]
 SEG=f'seg_{TAG}'; os.makedirs(SEG,exist_ok=True)
 def yavg(c,s,d):
