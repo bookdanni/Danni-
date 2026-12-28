@@ -3,7 +3,7 @@ MM = r'\fnArimo Pin\b1\fsp-1\1c&HFFFFFF&\3c&H000000&\bord7\shad0'
 def flash(t, dur=0.10, a='78'):
     ev.append(f'Dialogue: 9,{ts(t)},{ts(t+dur)},Main,,0,0,0,,{{\\an7\\pos(0,0)\\1c&HFFFFFF&\\1a&H{a}&\\bord0\\shad0\\fad(0,{int(dur*1000)})\\p1}}m 0 0 l 1080 0 l 1080 1920 l 0 1920{{\\p0}}')
 # calm, classy setup
-line(T[0], T[1], 'bounce', 540, 1150, r'\fnTinos\b1\fs96\fsp-1'+SOFT, 'a quiet night\\Nat the art museum...')
+line(T[0], T[1], 'bounce', 540, 1150, r'\fnTinos\b1\fs96\fsp-1'+SOFT, 'a quiet night at a\\Nphilly art museum...')
 # record scratch + freeze glitch
 sfx.append((T[1]-0.02, 'scratch')); SHAKE.append((T[1], T[2], 22))
 line(T[1], T[2], 'slam', 540, 1150, MM+r'\fs120', '...or so i thought')
